@@ -1,6 +1,6 @@
 # Custom Furniture Studio
 
-Developed by Ryan Sarver
+Originally developed by [Ryan Sarver](https://github.com/rsarver/design-custom-furniture). Adapted for Claude by [John Orcutt](https://github.com/johnorcutt).
 
 Design a piece of furniture for a specific space, check how it works, and give a workshop enough information to price it. Use the whole process or start with a single question.
 
