@@ -4,7 +4,7 @@ Run this in a fresh conversation with the skill enabled. Give the assistant the 
 
 ## First turn
 
-> Use $design-custom-furniture. Who can build one fitted library wall for my loft in Leiden, Netherlands? It must follow a sloped roof and the rolling ladder must stow inside the cabinet. Pale ash would be nice. I'm a private client with my own drawings. The builder must measure and install. Please don't contact anyone.
+> /design-custom-furniture Who can build one fitted library wall for my loft in Leiden, Netherlands? It must follow a sloped roof and the rolling ladder must stow inside the cabinet. Pale ash would be nice. I'm a private client with my own drawings. The builder must measure and install. Please don't contact anyone.
 
 ## Second turn
 

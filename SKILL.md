@@ -27,6 +27,13 @@ For an ongoing project, keep the following fields in a compact project record an
 
 Keep private notes outside supplier and public exports. Never store client data in this skill. Default to mm for technical work and plain descriptive titles. Use the user's language, destination, delivery needs and currency. Keep budget and timing separate. A target arrival is different from a workshop commitment.
 
+## Work with Claude's tools
+
+- **Calculators.** The bundled scripts live in this skill's folder, while the user's project is usually the working directory. Run them by full path, for example `python3 "${CLAUDE_SKILL_DIR}/scripts/check_fit.py" project.json`. If that variable is not filled in, use the folder containing this file. The same applies to script commands in the reference files. Save inputs and results in the user's project, never in the skill folder.
+- **Photos and drawings.** Open supplied images and PDFs and look at them before describing the room or piece.
+- **Visuals.** Draw dimensioned plans, elevations, sections and concept views as SVG or HTML from one set of dimensions, then render and inspect them before sharing. Create photorealistic images only if an image generation tool is connected. Otherwise say so, offer a vector concept and, if useful, write a prompt the user can run elsewhere.
+- **Research and messages.** Use web search and page fetching for makers, products and current terms. Use connected email only to find relevant correspondence or prepare drafts, subject to the authorization rules below. If a tool is missing, name the gap and continue with what is available.
+
 ## Move through the relevant stages
 
 1. **Room and use.** Map the piece from every visible side. Identify why the existing setup fails, what stays and what can disappear. Inventory objects, reach, obstructions, storage, maintenance, access and light. Request a measured reference instead of guessing scale from perspective. Translate observed cues into specific design decisions. Read [visuals and handoff](references/visuals-and-handoff.md) for concepts, drawings or presentation.

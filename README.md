@@ -6,16 +6,16 @@ Design a piece of furniture for a specific space, check how it works, and give a
 
 > I want a record cabinet for this alcove. Here are photos from both sides of the room and the dimensions of my amplifier. Give me two design directions. Show me where the cables go and how I can reach them.
 
-## Install in Codex
+## Install in Claude Code
 
-To use the skill across projects, clone this repository into your [personal skills folder](https://developers.openai.com/codex/skills/). Use this command if you have access to the repository and have not already installed the skill locally.
+This is a Claude version of [Ryan Sarver's Codex skill](https://github.com/rsarver/design-custom-furniture). To use it across projects, clone it into your [personal skills folder](https://code.claude.com/docs/en/skills).
 
 ```sh
-mkdir -p "$HOME/.agents/skills"
-git clone https://github.com/rsarver/design-custom-furniture.git "$HOME/.agents/skills/design-custom-furniture"
+mkdir -p "$HOME/.claude/skills"
+git clone https://github.com/johnorcutt/design-custom-furniture.git "$HOME/.claude/skills/design-custom-furniture"
 ```
 
-For a single project, put the skill folder under that project's `.agents/skills/` instead. Invoke it with `$design-custom-furniture`. Use one installation per environment to avoid duplicate entries. The clearance and structural calculators run with Python 3 and the standard library.
+For a single project, put the skill folder under that project's `.claude/skills/` instead. Invoke it with `/design-custom-furniture`, or describe your furniture project and Claude can load it automatically. Update it with `git pull` in the skill folder. The clearance and structural calculators run with Python 3 and the standard library.
 
 ## Start anywhere
 
@@ -30,11 +30,11 @@ For a single project, put the skill folder under that project's `.agents/skills/
 | Buying | Compare the delivered cost, lead time and exclusions of these two offers. What would standard legs save? |
 | Presentation | Create a public set from the approved design. Use descriptive headings and remove private project details. |
 
-The [skill](SKILL.md) covers [fit and services](references/fit-and-services.md), [structural review](references/structure.md), [visuals and handoff](references/visuals-and-handoff.md), [workshop sourcing](references/workshop-sourcing.md) and [makers and quotes](references/makers-and-quotes.md). Image generation, CAD, web research and communications depend on tools in the host environment.
+The [skill](SKILL.md) covers [fit and services](references/fit-and-services.md), [structural review](references/structure.md), [visuals and handoff](references/visuals-and-handoff.md), [workshop sourcing](references/workshop-sourcing.md) and [makers and quotes](references/makers-and-quotes.md). Claude can draw plans and concepts as SVG or HTML. Photorealistic images, CAD, web research and communications depend on the tools you have connected.
 
 ## Find a workshop
 
-> Use $design-custom-furniture to find someone to make one walnut record cabinet from my drawings. The tambour door needs to slide around the corner. I’m in Utrecht, Netherlands, and can assemble it myself.
+> /design-custom-furniture Find someone to make one walnut record cabinet from my drawings. The tambour door needs to slide around the corner. I’m in Utrecht, Netherlands, and can assemble it myself.
 
 The skill asks whether to search **locally, remotely or both** if you haven't already specified a preference. It looks for completed pieces that demonstrate the difficult details, checks whether the workshop accepts your kind of commission and looks into delivery or installation at your destination.
 
